@@ -28,7 +28,10 @@ A mobile-first online financial-inclusion demonstration for Filipino microentrep
 - `render-production.yaml` — controlled production foundation with no demo data or mock financial actions;
 - `backend/docker-compose.yml` — local demonstration;
 - `deploy/docker-compose.production.yml` — self-hosted PostgreSQL deployment;
-- `ONLINE-START-HERE.md` — easiest deployment instructions.
+- `ONLINE-START-HERE.fastapi==0.116.1
+uvicorn[standard]==0.35.0
+sqlalchemy==2.0.41
+psycopg[binary]==3.3.4md` — easiest deployment instructions.
 
 ## Safety defaults
 
