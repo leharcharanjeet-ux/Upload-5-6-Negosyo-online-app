@@ -48,3 +48,7 @@ psycopg[binary]==3.3.4md` — easiest deployment instructions.
 ## Important limitation
 
 This software is not proof of a licence and does not authorize lending. The online demonstration uses fictional records and mock integrations. Real operations require an appropriately authorized Philippine entity, legal and privacy review, secure infrastructure, and approved service providers.
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+sqlalchemy==2.0.41
+psycopg[binary]==3.3.4
